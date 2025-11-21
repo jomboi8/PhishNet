@@ -15,7 +15,7 @@ The scenario focuses on analyzing a phishing email sent to an accounting departm
 
 ---
 
-## 🛠️ Tools Used
+##  Tools Used
 
 - **Linux terminal (Kali)**  
 - **`cat`, `grep`, `less`** – for viewing and searching in the `.eml` file  
@@ -25,7 +25,7 @@ The scenario focuses on analyzing a phishing email sent to an accounting departm
 
 ---
 
-## 🔍 Step 1 – Inspect the Raw Email
+##  Step 1 – Inspect the Raw Email
 
 After extracting `PhishNet.zip`, I got a file called `email.eml`.
 
