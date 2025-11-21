@@ -194,7 +194,7 @@ Best regards,<br>Finance Department<br>Business Finance Ltd.
 
 ---
 
-## 📎 Step 4 – Parse the Attachment (MIME Part)
+## Step 4 – Parse the Attachment (MIME Part)
 
 Below the HTML body, there is a MIME section for the attachment:
 
